@@ -1,0 +1,12 @@
+python
+motorcycles = [
+    "Kawasaki Z650",
+    "Kawasaki Z900",
+    "Honda CB650R",
+    "Yamaha MT-07"
+]
+
+print("Каталог MotoSalon")
+
+for motorcycle in motorcycles:
+    print(motorcycle)
